@@ -1,13 +1,12 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "test",
+    'name': "OpenAI GPT 文字回應",
 
     'summary': """
-        Short (1 phrase/line) summary of the module's purpose, used as
-        subtitle on modules listing or apps.openerp.com""",
+        透過網址參數呼叫 OpenAI API，並在網頁輸出模型回應""",
 
     'description': """
-        Long description of module's purpose
+        於 /extraaddons/?prompt=問題 呼叫 OpenAI Completions API，將回應以文字輸出。
     """,
 
     'author': "My Company",
@@ -18,6 +17,7 @@
     # for the full list
     'category': 'Uncategorized',
     'version': '0.1',
+    'license': 'GPL-3',
 
     # any module necessary for this one to work correctly
     'depends': ['base'],
