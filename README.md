@@ -24,7 +24,7 @@
 ```
 
 - **模組骨架**：以 Odoo scaffold 建立 `odoo_gpt` 模組，核心邏輯集中在 `controllers/controllers.py`，其餘為模組的標準骨架檔案。
-- **路由**：`@http.route('/extraaddons/', type='http', auth='public')`，從網址參數 `prompt` 取得問題。
+- **路由**：`@http.route('/extraaddons/', type='http', auth='public', website=True)`，從網址參數 `prompt` 取得問題。
 - **呼叫模型**：以 `requests` 送出 Completions API 請求（`max_tokens=100`、`temperature=0`），成功時回傳 `choices[0].text`，失敗時回傳 API 的錯誤訊息。
 
 ## 設置與執行
@@ -65,14 +65,14 @@ odoo_gpt_addons/
 │       │   └── controllers.py  # 路由與 OpenAI API 呼叫（核心邏輯）
 │       ├── models/
 │       │   ├── __init__.py
-│       │   └── models.py
+│       │   └── models.py       # 骨架檔，內容為註解
 │       ├── views/
-│       │   ├── views.xml
-│       │   └── templates.xml
+│       │   ├── views.xml       # 骨架檔，內容為註解
+│       │   └── templates.xml   # 骨架檔，內容為註解
 │       ├── demo/
-│       │   └── demo.xml
+│       │   └── demo.xml        # 骨架檔，內容為註解
 │       └── security/
-│           └── ir.model.access.csv
+│           └── ir.model.access.csv  # 骨架檔，目前沒有載入（__manifest__ 中已註解）
 ├── LICENSE                     # GPL-3.0
 ├── .gitignore
 └── README.md
